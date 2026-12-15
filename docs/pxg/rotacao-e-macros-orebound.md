@@ -33,11 +33,14 @@ Isto foi confirmado com três Pokémon na live: os números de cooldown só bate
 | Slot | Pokémon | Função | Tecla para o chamar |
 |---|---|---|---|
 | 1 | Mega Aerodactyl | lura (sempre fora) | Ctrl+F1 |
-| 2 | Shiny Pupitar | burst | Ctrl+F2 |
-| 3 | Shiny Krookodile | burst forte (sai sozinho) | Ctrl+F3 |
-| 4 | Mega Barbaracle | burst + acabar bichos | Ctrl+F4 |
-| 5 | Shiny Rhydon (TM) | burst | Ctrl+F5 |
-| 6 | Mega Excadrill | burst | Ctrl+F6 |
+| 2 | Shiny Pupitar | burst com CC (slow e blind), sai sozinho | Ctrl+F2 |
+| 3 | Shiny Krookodile | burst com CC (Sand Tomb: stun) | Ctrl+F3 |
+| 4 | Mega Barbaracle | burst **sem CC**, acaba os bichos | Ctrl+F4 |
+| 5 | Shiny Rhydon (TM) | burst com CC (Epicenter: stun) | Ctrl+F5 |
+| 6 | Mega Excadrill | burst **sem CC** | Ctrl+F6 |
+
+**Regra do CC:** o Barbaracle e o Excadrill não têm controlo. Saem sempre **logo a
+seguir** a um Pokémon com stun, para os bichos estarem presos e não te matarem o boneco.
 
 Chamar outro Pokémon com Ctrl+F(slot) recolhe o que está fora e solta o novo, com uma só tecla.
 
@@ -109,9 +112,9 @@ Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de
 ## 5. A rotação: ciclo de 3 lures
 
 ```
-LURE A   F1 (Ancient Armor) → puxa → [Lura] → [Burst 3] Krookodile (+ Elixir se pronto) → Ctrl+F1 + Potion
-LURE B   F1 (Ancient Armor) → puxa → [Lura] → [Burst 5] Rhydon TM → [Burst 2] Pupitar  → Ctrl+F1 + Potion
-LURE C   F1 (Ancient Armor) → puxa → [Lura] → [Burst 6] Excadrill → [Burst 4] Barbaracle → Ctrl+F1 + Potion
+LURE A   F1 (Ancient Armor) → puxa → [Lura] → [Burst 2] Pupitar (+ Elixir se pronto)      → Ctrl+F1 + Potion
+LURE B   F1 (Ancient Armor) → puxa → [Lura] → [Burst 3] Krookodile → [Burst 4] Barbaracle → Ctrl+F1 + Potion
+LURE C   F1 (Ancient Armor) → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill  → Ctrl+F1 + Potion
 …e volta à A.
 ```
 
@@ -124,8 +127,8 @@ LURE C   F1 (Ancient Armor) → puxa → [Lura] → [Burst 6] Excadrill → [Bur
 
 ### Se a lure não fechar
 1. Sobram 1 ou 2 bichos: acaba-os com os golpes de alvo único (F7 em diante) do último Pokémon, como o Mass Roon faz com o Barbaracle.
-2. **A lure A não fecha:** usa o Elixir nela sempre que puderes. Se ainda assim não fechar, passa o **Pupitar para a A** (Krookodile + Pupitar), e a B fica com o Rhydon TM sozinho.
-3. **A B ou a C sobram muito** (os bichos morrem antes do segundo Pokémon): é dano desperdiçado. Diz-me e passo esse Pokémon para a lure que precisa.
+2. **A lure A não fecha:** usa o Elixir nela sempre que puderes. Se ainda assim não fechar, passa o **Barbaracle para a A** (Pupitar → Barbaracle), e a B fica com o Krookodile sozinho. O Pupitar prende os bichos com slow e blind antes de o Barbaracle sair.
+3. **A B ou a C sobram muito** (os bichos morrem antes do segundo Pokémon): é dano desperdiçado. Diz-me e passo esse Pokémon para a lure que precisa, mantendo sempre um Pokémon com CC antes do Barbaracle e do Excadrill.
 
 ---
 
