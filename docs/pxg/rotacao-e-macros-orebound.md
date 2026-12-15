@@ -64,14 +64,14 @@ A macro de burst carrega sempre as teclas 1 a 6. Quando sobra um lugar nos golpe
 
 | Pokémon | 1 | 2 | 3 | 4 | 5 | 6 | 7 em diante |
 |---|---|---|---|---|---|---|---|
-| Mega Aerodactyl | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(à mão, só lure A com Elixir)* | Bite | Rock Throw, Rock Slide |
+| Mega Aerodactyl ✅ | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(à mão, só lure A com Elixir)* | Bite | Rock Throw, Rock Slide |
 | Shiny Pupitar ✅ | Ancient Power | Sand Tomb | Hyper Beam | Magnitude (50) | Earthquake *(slow)* | Sandstorm *(blind + slow)* | Rock Tomb, Dark Pulse, Rock Slide, Stone Edge |
-| Shiny Krookodile | Dig | Stomping Tantrum | Earthquake (50) | Shadow Rush (50) | Bite | Sand Tomb *(stun)* | Crunch, Sand Attack, Scratch |
-| Mega Barbaracle | Hone Claws *(buff)* | Falling Rocks | Rock Blast | Stone Edge (50) | Rock Throw | Power-Up Punch *(slow, alvo)* | Bubble Beam |
-| Shiny Rhydon (TM) | Earth Power | Fissure | Magnitude (50) | Horn Drill | Earthquake *(slow)* | Epicenter *(stun)* | Horn Burst, Mud Sludge, Horn Attack |
-| Mega Excadrill | Dig | Earthquake | Earth Power | Fissure (50) | Horn Drill | Sandstorm *(blind + slow)* | Iron Head, Sand Attack |
+| Shiny Krookodile ✅ | Dig | Stomping Tantrum | Earthquake (50) | Shadow Rush (50) | Bite | Sand Tomb *(stun)* | Crunch, Sand Attack, Scratch |
+| Mega Barbaracle ✅ | Hone Claws *(buff)* | Falling Rocks | Rock Blast | Stone Edge (50) | Rock Throw | Power-Up Punch *(slow, alvo)* | Bubble Beam |
+| Shiny Rhydon (TM) ✅ | Earth Power | Fissure | Magnitude (50) | Horn Drill | Earthquake *(slow)* | Epicenter *(stun)* | Horn Burst, Mud Sludge, Horn Attack |
+| Mega Excadrill ✅ | Dig | Earthquake | Earth Power | Fissure (50) | Horn Drill | Sandstorm *(blind + slow)* | Iron Head, Sand Attack |
 
-✅ = já arrumado e confirmado no jogo.
+✅ = já arrumado no jogo (confirmado no print do Pupitar e no teu ficheiro de configurações).
 
 Notas:
 - **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O Stone Edge fica fora da macro: só o usas na lure A (ver secção 5).
@@ -111,13 +111,13 @@ Passos no jogo:
 
 Isto também resolve o Ctrl+F1, que não funcionava no teu PC: chamar o Aero passa a ser só F1.
 
-**Por ficheiro, em vez de mudar à mão:** há um `settings.otml` só com estas teclas (perfil "Nightmare")
-e as marcações do mapa do Alemaosao, sem mais nada das configurações dele.
-1. Guarda primeiro o teu: Opções (O) → Backup → Salvar, numa pasta tua, com tudo marcado.
-2. Na pasta do mapa do Alemaosao, troca o `settings.otml` dele por este. O `minimap.otmm` fica.
-3. Opções (O) → Backup → Carregar → caminho dessa pasta → marca Mapa, Marcações do mapa e Configurações → Carregar.
-4. Confirma em Atalhos (K). Se o jogo tiver reposto o resto das opções, volta a pôr as teclas que eram
-   só tuas (por exemplo R para o Revive, a Potion e o Elixir).
+**Por ficheiro, em vez de mudar à mão:** foi feito a partir do teu próprio `settings.otml` (backup do jogo).
+Só mudam os golpes e o Chamar no perfil "Padrão". Tudo o resto fica como tinhas: R para o Revive, as
+teclas do numpad para os itens, a barra de ações e as opções.
+1. Guarda o teu `settings` original noutro sítio, como cópia.
+2. Põe o ficheiro novo na pasta do backup, no lugar do antigo, ao lado do `minimap.otmm`.
+3. Opções (O) → Backup → Carregar → caminho dessa pasta → marca só Configurações → Carregar.
+4. Confirma em Atalhos (K).
 
 ### As 6 macros do ElfKey
 
