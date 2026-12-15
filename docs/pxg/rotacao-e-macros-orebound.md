@@ -111,6 +111,14 @@ Passos no jogo:
 
 Isto também resolve o Ctrl+F1, que não funcionava no teu PC: chamar o Aero passa a ser só F1.
 
+**Por ficheiro, em vez de mudar à mão:** há um `settings.otml` só com estas teclas (perfil "Nightmare")
+e as marcações do mapa do Alemaosao, sem mais nada das configurações dele.
+1. Guarda primeiro o teu: Opções (O) → Backup → Salvar, numa pasta tua, com tudo marcado.
+2. Na pasta do mapa do Alemaosao, troca o `settings.otml` dele por este. O `minimap.otmm` fica.
+3. Opções (O) → Backup → Carregar → caminho dessa pasta → marca Mapa, Marcações do mapa e Configurações → Carregar.
+4. Confirma em Atalhos (K). Se o jogo tiver reposto o resto das opções, volta a pôr as teclas que eram
+   só tuas (por exemplo R para o Revive, a Potion e o Elixir).
+
 ### As 6 macros do ElfKey
 
 | Tecla do ElfKey | Nome da macro | Sequência |
