@@ -61,7 +61,7 @@ A macro de burst carrega sempre F1 a F6. Quando sobra um lugar em F1–F6, fica 
 
 | Pokémon | F1 | F2 | F3 | F4 | F5 | F6 | F7 em diante |
 |---|---|---|---|---|---|---|---|
-| Mega Aerodactyl | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(à mão, só lure A)* | Bite | Rock Throw, Rock Slide |
+| Mega Aerodactyl | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(à mão, só lure A com Elixir)* | Bite | Rock Throw, Rock Slide |
 | Shiny Pupitar | Ancient Power | Sand Tomb | Hyper Beam | Magnitude (50) | Earthquake *(slow)* | Sandstorm *(blind + slow)* | Rock Tomb, Dark Pulse, Rock Slide, Stone Edge |
 | Shiny Krookodile | Dig | Stomping Tantrum | Earthquake (50) | Shadow Rush (50) | Bite | Sand Tomb *(stun)* | Crunch, Sand Attack, Scratch |
 | Mega Barbaracle | Hone Claws *(buff)* | Falling Rocks | Rock Blast | Stone Edge (50) | Rock Throw | Power-Up Punch *(slow, alvo)* | Bubble Beam |
@@ -105,7 +105,7 @@ Notas:
 
 **Teclas normais (não são macros):**
 - **F1:** Ancient Armor do Aero, 3 a 6 s antes de puxar.
-- **F5:** Stone Edge do Aero, só na lure A, logo a seguir à macro "Lura".
+- **F5:** Stone Edge do Aero, só na lure A com Elixir, logo a seguir à macro "Lura".
 - **Ctrl+F1:** traz o Aero de volta depois dos bursts.
 - **Ultimate Nightmare Potion** no Aero sempre que ele volta. O Mass Roon faz isto em todas as lures.
 - **Elixir de Ataque** e **Revive**: alternados na lure A (ver abaixo).
@@ -121,17 +121,18 @@ LURE A, ciclo com Elixir:
   F1 → puxa → Elixir de Ataque → [Lura] + F5 (Stone Edge) → [Burst 2] Pupitar → Ctrl+F1 + Potion
 
 LURE A, ciclo com Revive:
-  F1 → puxa → [Lura] + F5 → Revive no Aero → [Lura] + F5 → [Burst 2] Pupitar → Ctrl+F1 + Potion
+  F1 → puxa → [Lura] → Revive no Aero → [Lura] → [Burst 2] Pupitar → Ctrl+F1 + Potion
 
 LURE B   F1 → puxa → [Lura] → [Burst 3] Krookodile → [Burst 4] Barbaracle → Ctrl+F1 + Potion
 LURE C   F1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill  → Ctrl+F1 + Potion
 …e volta à A, trocando Elixir ↔ Revive.
 ```
 
-- **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. Usa o Stone Edge (50 s), e a lure alterna entre Elixir e Revive:
-  - **Elixir:** antes da macro "Lura", para os +35% durante 20 s apanharem o Aero e o Pupitar.
-  - **Revive:** dá ao Aero um segundo combo completo, incluindo o Stone Edge.
-- **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s. Como o Stone Edge é usado uma vez por ciclo, está sempre pronto quando chega a lure A.
+- **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
+  - **Elixir:** antes da macro "Lura", para os +35% durante 20 s apanharem o Aero e o Pupitar. Nesta lure o Aero usa o Stone Edge (F5).
+  - **Revive:** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
+- **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
+- **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
 - **Quando começar cada lure:** quando o **F1 do Aero (Ancient Armor) estiver pronto**. É o Aero que marca o ritmo, como na live.
 - **Quando passar ao Pokémon seguinte:** assim que o último golpe do combo sair, cerca de 2,5–3 s depois de carregares na macro.
 - **Ritmo de referência:** ~48 s por lure, ou seja, ~2,5 min por ciclo. É o tempo que o Disk 4 precisa para os golpes de 50 s voltarem.
