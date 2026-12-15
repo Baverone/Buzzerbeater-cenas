@@ -22,7 +22,7 @@
 - **Texto da interface:** todo em português de Portugal.
 - **Nada que jogue pelo jogador.** Sem teclas ou cliques enviados ao jogo, sem leitura de ecrã ou memória. Só informação e cronómetro.
 - **Disk:** intervalo `N` = `{1: 8, 2: 6, 3: 4, 4: 3}`. Por defeito Disk 4.
-- **Tempo na bola até ficar pronta:** o menor `t` inteiro com `t + floor(t/N) >= R`. O tick conta desde a entrada na bola. Fora da bola, desce 1 s/s.
+- **Tempo na bola até ficar pronta:** na bola o cooldown só desce pelo Disk: recupera `floor(t/N)` em `t` s, logo `t = N × R`. O tick conta desde a entrada na bola. Fora da bola, desce 1 s/s. (Corrigido a 2026-12-15, a partir de uma live do Mass Roon.)
 - **Itens** (editáveis):
   - Attack Elixir: +35% (`mult 1.35`) durante 20 s, recarga 210 s.
   - Nightmare Revive: recarga 300 s.
@@ -105,7 +105,7 @@ pxg/
 **Interfaces:**
 - Produces:
   - `DISK_INTERVAL: {1:8,2:6,3:4,4:3}`
-  - `ballRecovered(seconds:number, N:number): number`, que devolve `seconds + floor(seconds/N)`
+  - `ballRecovered(seconds:number, N:number): number`, que devolve `floor(seconds/N)`
   - `ballTimeToReady(remaining:number, N:number): number`, inteiro; `remaining` arredonda para cima
   - `remainingAfter(remaining, seconds, inBall:boolean, N): number`, que nunca é < 0
   - `remainingAt(remAtBall:number[], ballSince:number, at:number, N): number[]`
@@ -113,15 +113,15 @@ pxg/
 
 - [ ] **Step 1: Write the failing tests** em `pxg/tests/disk.test.mjs`:
   - `ballTimeToReady`:
-    - `(60,3)===45`, `(40,3)===30`, `(30,3)===23`, `(20,3)===15`, `(0,3)===0`, `(59.2,3)===45`;
-    - para R em 0..150 e N em [3,4,6,8], igual a uma procura linear do menor t.
-  - `ballRecovered(9,3)===12`.
-  - `remainingAfter`: `(40,30,true,3)===0`; `(40,10,false,3)===30`.
-  - `remainingAt([40,20],100,112,3)` → `[24,4]`.
+    - `(60,3)===180`, `(40,3)===120`, `(30,3)===90`, `(20,3)===60`, `(0,3)===0`, `(59.2,3)===180`;
+    - para R em 0..150 e N em [3,4,6,8], igual a uma procura linear do menor t com `floor(t/N) >= R`.
+  - `ballRecovered(9,3)===3`.
+  - `remainingAfter`: `(40,30,true,3)===30`; `(40,10,false,3)===30`.
+  - `remainingAt([40,20],100,112,3)` → `[36,16]`.
   - `earliestRelease`:
-    - `([40,20],[0,1],100,100,3)===130`;
-    - `([40,20],[0,1],100,140,3)===140`;
-    - `([40],[10],100,100,3)===123`.
+    - `([40,20],[0,1],100,100,3)===220`;
+    - `([40,20],[0,1],100,300,3)===300`;
+    - `([40],[10],100,100,3)===190`.
 - [ ] **Step 2:** Escrever `package.json` com `"type":"module"` e `"scripts":{"test":"node --test tests/","build":"node build.mjs","smoke":"node tests/ui.smoke.mjs"}`. Correr `cd pxg && npm test` → FAIL (módulo inexistente).
 - [ ] **Step 3: Implement `src/disk.js`.**
   - `earliestRelease` = `max(now, ballSince + ballTimeToReady(max_i(remAtBall[i]-offsets[i]), N))`.

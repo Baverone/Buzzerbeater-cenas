@@ -169,8 +169,12 @@ Tirado das legendas de três vídeos: "Nightmare Disk 4 e Hunt Pyroar",
 ### 7.1 Matemática do Disk (núcleo, com testes)
 
 - `R` = cooldown que falta a uma skill quando o Pokémon entra na bola, `N` = intervalo
-  do Disk. Tempo `t` na bola até ficar pronta: o menor `t` com
-  `t + floor(t / N) >= R`. Com N=3: 60 → 45 s, 40 → 30 s, 30 → 23 s, 20 → 15 s.
+  do Disk. **Na bola o cooldown só desce pelo Disk**: ao fim de `t` s na bola
+  recuperou `floor(t / N)`. Tempo até ficar pronta: `t = N × R`. Com N=3:
+  60 → 180 s, 50 → 150 s, 40 → 120 s, 20 → 60 s.
+  (Corrigido a 2026-12-15. A versão anterior somava o tempo normal ao do Disk.
+  Três Pokémon numa live do Mass Roon só batem certo com esta regra. Ver
+  `docs/pxg/rotacao-e-macros-orebound.md`.)
 - Fora da bola, `R` desce 1 s por segundo.
 - Pressuposto (decisão minha): o contador de N s começa quando o Pokémon entra
   na bola. Erro máximo ~1 s; a página mostra "±1 s".
