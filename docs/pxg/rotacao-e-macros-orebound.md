@@ -131,9 +131,10 @@ LURE C   F1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill
 
 - **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
   - **Elixir:** antes da macro "Lura", para os +35% durante 20 s apanharem o Aero e o Pupitar. Nesta lure o Aero usa o Stone Edge (F5).
-  - **Revive:** dá ao Aero um segundo combo de 40 s. Nesta     - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona com nenhum Pokémon cá fora.
+  - **Revive:** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
+    - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona com nenhum Pokémon cá fora.
     - Passos: depois da macro "Lura", Ctrl+F1 recolhe o Aero. Com o rato em cima do retrato dele na barra, carregas R. Ctrl+F1 volta a soltá-lo e a "Lura" faz o segundo combo. No fim entra o Pupitar.
-    - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o segundo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.ora, pronto para andar até à seguinte.
+    - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o segundo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.
 - **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
 - **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
 - **Quando começar cada lure:** quando o **F1 do Aero (Ancient Armor) estiver pronto**. É o Aero que marca o ritmo, como na live.
