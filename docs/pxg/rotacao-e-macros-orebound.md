@@ -72,11 +72,14 @@ Notas:
 - **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O Stone Edge fica fora da macro: só o usas na lure A (ver secção 5).
 - **O Barbaracle e o Excadrill** não têm stun. Acabam com o que têm de mais parecido (Power-Up Punch com slow, Sandstorm com blind), mas saem sempre depois de um Pokémon com stun.
 - **Shadow Rush** (golpe Nightmare do Krookodile) só funciona dentro da Nightmare.
-- **No Pupitar, a wiki tem dois golpes marcados como M6.** Confirma no jogo os nomes e arruma-os pela tabela.
+- **Pupitar confirmado no jogo:** tem os 10 golpes da tabela. O Hyper Beam e o Ancient Power são os dois "M6" da wiki.
+- **Na janela de golpes do jogo**, a fila de cima são os golpes 1 a 6 (F1–F6) e a de baixo os golpes 7 em diante. Arrumado pela tabela, a fila de cima fica com os 6 golpes da macro e a de baixo com os de alvo único.
+- **A ordem de origem no jogo é a da wiki**, com os golpes de alvo único primeiro. Por isso, em todos os Pokémon, o trabalho é subir os golpes de área para a fila de cima.
 
 ### Golpes frontais
 - O Pokémon sai no teu quadrado **virado para norte**. Chega à lure por sul, para os bichos ficarem a norte. Na live, o Mass Roon tinha os bichos a norte em todas as lures.
-- Prováveis frontais: **Stone Edge, Hyper Beam, Fissure, Rock Slide**. Não está confirmado, por isso vale a pena ver no jogo.
+- **Hyper Beam: confirmado frontal** ("grande área frontal" na descrição do jogo).
+- Prováveis frontais: **Stone Edge, Fissure, Rock Slide**. Vê no jogo passando o rato por cima do golpe: a descrição diz se é frontal.
 - Ancient Power, Falling Rocks, Giga Impact, Earthquake e Magnitude saem à volta do Pokémon.
 
 ---
@@ -173,5 +176,5 @@ Análise completa da live: `docs/pxg/analise-massroon-braviary.md`.
 - O intervalo mínimo entre golpes: começar em 400 ms e descer até ~250 ms.
 - A recarga real do Revive (a wiki diz 5 min).
 - Se Ctrl+F1 com o Aero cá fora o recolhe para a bola. É o que este ficheiro assume.
-- A direção dos golpes frontais.
+- Que outros golpes são frontais (o Hyper Beam já está confirmado).
 - Se as duplas fecham as lures ao teu nível (ver secção 5).
