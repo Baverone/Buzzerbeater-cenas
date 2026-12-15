@@ -4,6 +4,16 @@ Versão 1, de 2026-12-15. Feita a partir de 6 minutos de uma live do Mass Roon n
 Braviary (444 bichos/hora), aplicada ao team abaixo. O dano não foi testado:
 as duplas de cada lure afinam-se em jogo (ver "Se a lure não fechar").
 
+> **Em que hunts usar este team.** Quase todo o dano dele é Ground (Krookodile,
+> Rhydon TM, Excadrill e parte do Pupitar). Ground não acerta em Flying (na
+> Nightmare fica a 0,5×). Por isso:
+> - **Serve:** Luxray, Magnezone, Eelektross, Raichu e Manectric, Tynamo e
+>   Eelektrik, Elekid, Pyroar, Houndoom, Torkoal, Turtonator, Simisear, Mixed
+>   Fire, Magby e Pansear, Litleo, Lycanroc, Rockruff, Cranidos, Rampardos e
+>   Sudowoodo, Grimer, Alolan Grimer, Muk e Seviper.
+> - **Não serve:** Braviary, Honchkrow, Pidgeot, Rufflet e Farfetch'd. Lá
+>   precisas de um team de golpes Rock, como o do Mass Roon na secção 6.
+
 ---
 
 ## 1. Como o Disk 4 funciona de facto
