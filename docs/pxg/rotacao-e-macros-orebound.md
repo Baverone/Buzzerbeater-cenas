@@ -109,6 +109,7 @@ Notas:
 - **Ctrl+F1:** traz o Aero de volta depois dos bursts.
 - **Ultimate Nightmare Potion** no Aero sempre que ele volta. O Mass Roon faz isto em todas as lures.
 - **Elixir de Ataque** e **Revive**: alternados na lure A (ver abaixo).
+- **R com o rato em cima do Aero:** usa o Revive. Fica fora das macros: o ElfKey só move o rato a partir de onde ele está, não consegue pô-lo num sítio fixo do ecrã. Truque: deixa o rato parado em cima do retrato do Aero na barra dos Pokémon (slot 1) durante a lure A, e o Revive passa a ser só carregar R.
 
 Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de macros da PXG permite.
 
@@ -121,7 +122,7 @@ LURE A, ciclo com Elixir:
   F1 → puxa → Elixir de Ataque → [Lura] + F5 (Stone Edge) → [Burst 2] Pupitar → Ctrl+F1 + Potion
 
 LURE A, ciclo com Revive:
-  F1 → puxa → [Lura] → Revive no Aero → [Lura] → [Burst 2] Pupitar → Ctrl+F1 + Potion
+  F1 → puxa → [Lura] → [Burst 2] Pupitar → R (rato no Aero) → Ctrl+F1 → [Lura] + Potion
 
 LURE B   F1 → puxa → [Lura] → [Burst 3] Krookodile → [Burst 4] Barbaracle → Ctrl+F1 + Potion
 LURE C   F1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill  → Ctrl+F1 + Potion
@@ -131,6 +132,8 @@ LURE C   F1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill
 - **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
   - **Elixir:** antes da macro "Lura", para os +35% durante 20 s apanharem o Aero e o Pupitar. Nesta lure o Aero usa o Stone Edge (F5).
   - **Revive:** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
+    - Ordem: Aero → Pupitar → Revive → Aero. A macro do Pupitar já recolhe o Aero para a bola. Enquanto o Pupitar bate, carregas R em cima do Aero na barra. Depois Ctrl+F1 e "Lura" para o segundo combo.
+    - Assim os bichos ficam sempre presos: o Aero acaba em stun, o Pupitar em slow + blind, e o Aero outra vez em stun. A lure também acaba com o Aero cá fora, pronto para andar até à seguinte.
 - **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
 - **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
 - **Quando começar cada lure:** quando o **F1 do Aero (Ancient Armor) estiver pronto**. É o Aero que marca o ritmo, como na live.
@@ -168,5 +171,6 @@ Análise completa da live: `docs/pxg/analise-massroon-braviary.md`.
 
 - O intervalo mínimo entre golpes: começar em 400 ms e descer até ~250 ms.
 - A recarga real do Revive (a wiki diz 5 min).
+- Se o R funciona no retrato do Aero na barra enquanto ele está na bola (com o Pupitar cá fora).
 - A direção dos golpes frontais.
 - Se as duplas fecham as lures ao teu nível (ver secção 5).
