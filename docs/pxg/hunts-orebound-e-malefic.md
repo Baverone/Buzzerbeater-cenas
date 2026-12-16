@@ -2,36 +2,36 @@
 
 ## 1. A regra que serve para qualquer team
 
-Os botões do rato funcionam **por lugar na bolsa**, não por Pokémon. Se arrumares qualquer team assim, os mesmos botões servem sem mexer em nada:
+Os botões funcionam **por lugar na bolsa**, não por Pokémon. Se arrumares qualquer team assim, as mesmas teclas servem sem mexer em nada:
 
 | Lugar | Papel | Chamar | Lure |
 |---|---|---|---|
-| 1 | **Quem lura** (com device). Golpe 1 = buff de defesa (carregas tu no F1). Golpes 2–4 = área, com o CC no 4. Golpe 5 = a skill de 50 s | `1` (Espaço) | todas |
-| 2 | Parceiro da lure A. **Tem de ter CC**. É quem bebe o Elixir de Ataque | `4` | A |
-| 3 | Abre a lure B. **Tem de ter CC** | `2` | B |
-| 4 | Fecha a lure B (pode não ter CC) | `5` | B |
-| 5 | Abre a lure C. **Tem de ter CC** | `3` | C |
-| 6 | Fecha a lure C (pode não ter CC) | `6` | C |
+| 1 | **Quem lura** (com device). Golpe 1 = a skill de 50 s. Golpes 2–5 = área. Golpe 6 = CC. Buff de defesa no golpe 7 (F7, à mão) | Espaço | todas |
+| 2 | Parceiro da lure A. **Tem de ter CC**. É quem bebe o Elixir de Ataque | Ctrl+F2 | A |
+| 3 | Abre a lure B. **Tem de ter CC** | Ctrl+F3 | B |
+| 4 | Fecha a lure B (pode não ter CC) | Ctrl+F4 | B |
+| 5 | Abre a lure C. **Tem de ter CC** | Ctrl+F5 | C |
+| 6 | Fecha a lure C (pode não ter CC) | Ctrl+F6 | C |
 
-Nos lugares 2 a 6, os golpes 1 a 6 da barra são os de área, e **o CC fica em último** (ou penúltimo).
+Em todos os Pokémon: **skill de 50 s no golpe 1, CC no golpe 6.**
 
-Depois de chamar, carregas num dos **2 botões de combo**, que servem para qualquer Pokémon:
-- `7` **com 50** (golpes 1 a 6): todos os Pokémon de burst, e quem lura na lure do Elixir.
-- `.` **sem 50** (golpes 1 a 4): quem lura, nas outras lures e nos dois combos da lure do Revive.
+Depois de chamar e dar Ficar Parado (`/` no rato), carregas num dos **2 botões de golpes**, que servem para qualquer Pokémon:
+- `1` **golpes 1 a 6**: todos os Pokémon de burst, e quem lura na lure do Elixir.
+- `2` **golpes 2 a 6**: quem lura, nas outras lures e nos dois combos da lure do Revive.
 
 Ciclo de 3 lures, sempre igual:
 
 ```
-LURE A   [7]  →  [4] [7] + Elixir        ou        [.] → Revive → [.] → [4] [7]
-LURE B   [.]  →  [2] [7]  →  [5] [7]
-LURE C   [.]  →  [3] [7]  →  [6] [7]
+LURE A   [1]  →  lugar 2 [1] + Elixir          ou          [2] → Revive → [2] → lugar 2 [1]
+LURE B   [2]  →  lugar 3 [1]  →  lugar 4 [1]
+LURE C   [2]  →  lugar 5 [1]  →  lugar 6 [1]
 ```
 
-Antes de puxar, carregas no F1 (buff de quem lura). No fim de cada lure, trazes quem lura de volta com o Espaço (`1`).
+Antes de puxar, carregas no F7 (buff de quem lura). No fim de cada lure, trazes quem lura de volta com o Espaço.
 
-**Na lure do Elixir de Ataque, quem lura usa sempre a skill de 50 s** (golpe 5): é o combo com 50 (`7`). Nas outras lures e na do Revive usa o combo sem 50 (`.`).
+**Na lure do Elixir de Ataque, quem lura usa sempre a skill de 50 s**: é o botão `1`. Nas outras lures e na do Revive usa o `2`.
 
-**O Elixir vai no Pokémon do lugar 2**: chamas (`4`), carregas no `7` e bebes o Elixir logo a seguir. No Ultra Lab é igual: chamas, `7` e Elixir.
+**O Elixir vai no Pokémon do lugar 2**: chamas, Ficar Parado, Elixir (`4` no rato) e golpes 1 a 6. No Ultra Lab é igual.
 
 ## 2. Orebound — o teu team atual
 
