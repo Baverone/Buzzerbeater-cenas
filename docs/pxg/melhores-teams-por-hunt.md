@@ -4,7 +4,7 @@ Cada team está pela **ordem da bolsa**, para as mesmas macros e botões servire
 
 | Lugar | Papel | Botão |
 |---|---|---|
-| 1 | quem lura | `.` / `1` (Elixir) / `7` (Revive) |
+| 1 | quem lura. Golpe 5 = a skill de 50 s, usada só na lure do Elixir | `.` / `1` (Elixir + skill de 50 s) / `7` (Revive) |
 | 2 | lure A, o mais forte | `4` |
 | 3 | abre a lure B, com CC | `2` |
 | 4 | fecha a lure B | `5` |

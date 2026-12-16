@@ -18,12 +18,14 @@ Em cada Pokémon, os golpes 1 a 6 da barra são os de área, e **o CC fica em ú
 Ciclo de 3 lures, sempre igual:
 
 ```
-LURE A   [.] ou [1] Elixir ou [7] Revive  →  [4]
+LURE A   [1] Elixir + skill de 50 s  ou  [.] → [7] Revive   →  [4]
 LURE B   [.]  →  [2]  →  [5]
 LURE C   [.]  →  [3]  →  [6]
 ```
 
 Antes de puxar, carregas no F1 (buff de quem lura). No fim de cada lure, trazes quem lura de volta com o Espaço.
+
+**Na lure do Elixir de Ataque, quem lura usa sempre a skill de 50 s** (golpe 5). O botão `1` já a carrega a seguir aos golpes 2–4. Nas outras lures e na do Revive não a usa.
 
 ## 2. Orebound — o teu team atual
 

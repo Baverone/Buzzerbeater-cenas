@@ -1,8 +1,8 @@
 # Rotação e macros — team Orebound (Nightmare, Disk 4)
 
-Versão 2, de 2026-12-15, com as teclas do jogo reformuladas (secção 4). Feita a partir de 6 minutos
-de uma live do Mass Roon na hunt Braviary (444 bichos/hora), aplicada ao team abaixo. O dano não
-foi testado: as duplas de cada lure afinam-se em jogo (ver "Se a lure não fechar").
+Versão 3, de 2026-12-16: teclas do jogo e macros do rato (Razer Naga + Synapse) como estão agora.
+A rotação vem de 6 minutos de uma live do Mass Roon na hunt Braviary (444 bichos/hora), aplicada ao
+team abaixo. O dano não foi testado: as duplas de cada lure afinam-se em jogo (ver "Se a lure não fechar").
 
 > **Em que hunts usar este team.** Quase todo o dano dele é Ground (Krookodile,
 > Rhydon TM, Excadrill e parte do Pupitar). Ground não acerta em Flying (na
@@ -12,7 +12,7 @@ foi testado: as duplas de cada lure afinam-se em jogo (ver "Se a lure não fecha
 >   Fire, Magby e Pansear, Litleo, Lycanroc, Rockruff, Cranidos, Rampardos e
 >   Sudowoodo, Grimer, Alolan Grimer, Muk e Seviper.
 > - **Não serve:** Braviary, Honchkrow, Pidgeot, Rufflet e Farfetch'd. Lá
->   precisas de um team de golpes Rock, como o do Mass Roon na secção 6.
+>   precisas de um team de golpes Rock (ver `melhores-teams-por-hunt.md`).
 
 ---
 
@@ -30,14 +30,14 @@ Isto foi confirmado com três Pokémon na live: os números de cooldown só bate
 
 ## 2. O team e a função de cada um
 
-| Slot | Pokémon | Função | Tecla para o chamar |
-|---|---|---|---|
-| 1 | Mega Aerodactyl | lura e dá dano (tem o device), sempre fora | F1 |
-| 2 | Shiny Pupitar | burst com CC (slow e blind), sai sozinho | F2 |
-| 3 | Shiny Krookodile | burst com CC (Sand Tomb: stun) | F3 |
-| 4 | Mega Barbaracle | burst **sem CC**, acaba os bichos | F4 |
-| 5 | Shiny Rhydon (TM) | burst com CC (Epicenter: stun) | F5 |
-| 6 | Mega Excadrill | burst **sem CC** | F6 |
+| Slot | Pokémon | Função | Chamar | Botão do rato |
+|---|---|---|---|---|
+| 1 | Mega Aerodactyl | lura e dá dano (tem o device), sempre fora | Espaço | `1` / `.` / `7` |
+| 2 | Shiny Pupitar | burst, sai sozinho com o Aero (lure A) | Ctrl+F2 | `4` |
+| 3 | Shiny Krookodile | burst com CC (Sand Tomb: stun) | Ctrl+F3 | `2` |
+| 4 | Mega Barbaracle | burst **sem CC**, acaba os bichos | Ctrl+F4 | `5` |
+| 5 | Shiny Rhydon (TM) | burst com CC (Epicenter: stun) | Ctrl+F5 | `3` |
+| 6 | Mega Excadrill | burst **sem CC** | Ctrl+F6 | `6` |
 
 **Regras do CC:**
 - O Barbaracle e o Excadrill não têm controlo. Saem sempre **logo a seguir** a um Pokémon
@@ -45,14 +45,13 @@ Isto foi confirmado com três Pokémon na live: os números de cooldown só bate
 - O golpe de CC é sempre o **último** do combo, ou o penúltimo, para o stun durar o mais
   possível enquanto o Pokémon seguinte bate.
 
-Chamar outro Pokémon com F(slot) recolhe o que está fora e solta o novo, com uma só tecla.
-Carregar na tecla do Pokémon que está fora recolhe-o para a bola.
+Chamar outro Pokémon recolhe o que está fora e solta o novo, com uma só tecla. O Espaço traz o Aero de volta.
 
 ---
 
 ## 3. Ordem dos golpes na barra (igual para todos)
 
-O golpe 1 sai com a tecla 1, o golpe 2 com a tecla 2, e assim por diante (golpe 10 = tecla 0).
+O golpe 1 sai com o F1, o golpe 2 com o F2, e assim por diante até ao F12.
 
 **Regra:**
 - **Golpe 1:** buff, se o Pokémon tiver um.
@@ -60,11 +59,11 @@ O golpe 1 sai com a tecla 1, o golpe 2 com a tecla 2, e assim por diante (golpe 
 - **No fim, no golpe 6 (ou 5):** o CC.
 - **Golpe 7 em diante:** alvo único e o resto.
 
-A macro de burst carrega sempre as teclas 1 a 6. Quando sobra um lugar nos golpes 1–6, fica lá um golpe de alvo único, que sai no bicho marcado e não estraga nada.
+A macro de burst carrega sempre F1 a F6. Quando sobra um lugar nos golpes 1–6, fica lá um golpe de alvo único, que sai no bicho marcado e não estraga nada.
 
 | Pokémon | 1 | 2 | 3 | 4 | 5 | 6 | 7 em diante |
 |---|---|---|---|---|---|---|---|
-| Mega Aerodactyl ✅ | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(à mão, só lure A com Elixir)* | Bite | Rock Throw, Rock Slide |
+| Mega Aerodactyl ✅ | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(só na lure A com Elixir: botão 1)* | Bite | Rock Throw, Rock Slide |
 | Shiny Pupitar ✅ | Ancient Power | Sand Tomb | Hyper Beam | Magnitude (50) | Earthquake *(slow)* | Sandstorm *(blind + slow)* | Rock Tomb, Dark Pulse, Rock Slide, Stone Edge |
 | Shiny Krookodile ✅ | Dig | Stomping Tantrum | Earthquake (50) | Shadow Rush (50) | Bite | Sand Tomb *(stun)* | Crunch, Sand Attack, Scratch |
 | Mega Barbaracle ✅ | Hone Claws *(buff)* | Falling Rocks | Rock Blast | Stone Edge (50) | Rock Throw | Power-Up Punch *(slow, alvo)* | Bubble Beam |
@@ -74,7 +73,7 @@ A macro de burst carrega sempre as teclas 1 a 6. Quando sobra um lugar nos golpe
 ✅ = já arrumado no jogo (confirmado no print do Pupitar e no teu ficheiro de configurações).
 
 Notas:
-- **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O Stone Edge fica fora da macro: só o usas na lure A (ver secção 5).
+- **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O **Stone Edge (golpe 5) só sai na lure A com Elixir**: a macro do botão 1 carrega-o a seguir ao Giga Impact. Nas outras lures e na do Revive, o Aero fica só com os golpes de 40 s.
 - **O Barbaracle e o Excadrill** não têm stun. Acabam com o que têm de mais parecido (Power-Up Punch com slow, Sandstorm com blind), mas saem sempre depois de um Pokémon com stun.
 - **Shadow Rush** (golpe Nightmare do Krookodile) só funciona dentro da Nightmare.
 - **Pupitar confirmado no jogo:** tem os 10 golpes da tabela. O Hyper Beam e o Ancient Power são os dois "M6" da wiki.
@@ -89,66 +88,50 @@ Notas:
 
 ---
 
-## 4. Teclas do jogo e macros do ElfKey
+## 4. Teclas do jogo e macros do rato
 
-### Teclas do jogo (nova configuração)
+### Teclas do jogo
 
-Regra: **F = Pokémon, números = golpes.** Sem Ctrl, e com os botões do rato todos livres.
+| Ação | Tecla |
+|---|---|
+| Golpes 1 … 12 | F1 … F12 |
+| Chamar 1 (Aero) | Espaço |
+| Chamar 2 … 6 | Ctrl+F2 … Ctrl+F6 |
+| Ficar Parado | Numpad / e Ctrl+F8 |
+| Elixir de Ataque | Ctrl+F7, no lugar dele na barra de ações |
+| Revive | R, com o rato em cima do retrato do Aero |
+| Transporte | Numpad 0 |
 
-| Separador do jogo | Ação | Tecla | O que mudar |
-|---|---|---|---|
-| Golpes | Usar 1 … 12 | 1 2 3 4 5 6 7 8 9 0 - = | apagar a segunda coluna (F1–F12) |
-| Pokémon | Chamar 1 … 6 | F1 … F6 | trocar Ctrl+F1 … Ctrl+F6 por F1 … F6 |
-| Pokémon | Ficar Parado | Numpad7 | fica igual |
-| Modos de Batalha | todos | como estão | fica igual |
-| Itens | Revive | R (com o rato em cima do Aero) | fica igual |
-| Rato | todos os botões | livres | nada |
+As macros usam o Ctrl+F2 … Ctrl+F8 por dentro. Não precisas de as decorar.
 
-Passos no jogo:
-1. Em **Golpes**, apaga as teclas F1 a F12 da segunda coluna. Ficam só 1 … =.
-2. Em **Pokémon**, muda "Chamar 1" a "Chamar 6" para F1 … F6, sem Ctrl.
-3. Se o jogo avisar que alguma das F1–F6 já está noutra ação, tira-a de lá.
+### Macros do rato (Synapse)
 
-Isto também resolve o Ctrl+F1, que não funcionava no teu PC: chamar o Aero passa a ser só F1.
+Cada botão corre uma macro **uma vez** ("tocar uma vez").
 
-**Por ficheiro, em vez de mudar à mão:** foi feito a partir do teu próprio `settings.otml` (backup do jogo).
-Só mudam os golpes e o Chamar no perfil "Padrão". Tudo o resto fica como tinhas: R para o Revive, as
-teclas do numpad para os itens, a barra de ações e as opções.
-1. Guarda o teu `settings` original noutro sítio, como cópia.
-2. Põe o ficheiro novo na pasta do backup, no lugar do antigo, ao lado do `minimap.otmm`.
-3. Opções (O) → Backup → Carregar → caminho dessa pasta → marca só Configurações → Carregar.
-4. Confirma em Atalhos (K).
-
-### As 6 macros do ElfKey
-
-| Tecla do ElfKey | Nome da macro | Sequência |
+| Botão | Macro | O que faz |
 |---|---|---|
-| 1 | Lura | Numpad7 → 2 → 3 → 4 (Aero: Falling Rocks, Ancient Power, Giga Impact) |
-| 2 | Burst 2 | F2 → Numpad7 → 1 → 2 → 3 → 4 → 5 → 6 |
-| 3 | Burst 3 | F3 → Numpad7 → 1 … 6 |
-| 4 | Burst 4 | F4 → Numpad7 → 1 … 6 |
-| 5 | Burst 5 | F5 → Numpad7 → 1 … 6 |
-| 6 | Burst 6 | F6 → Numpad7 → 1 … 6 |
+| `1` | PXG 1 Aero Elixir | Elixir de Ataque → Ficar Parado → F2 Falling Rocks → F3 Ancient Power → F4 Giga Impact → **F5 Stone Edge (50 s)** |
+| `.` | PXG ponto Aero | Ficar Parado → F2 → F3 → F4 |
+| `7` | PXG 7 Aero Revive | Espaço (recolhe) → R (Revive) → Espaço (solta) → Ficar Parado → F2 → F3 → F4 |
+| `4` | PXG 4 Pupitar | Ctrl+F2 → Ficar Parado → F1 … F6 |
+| `2` | PXG 2 Krookodile | Ctrl+F3 → Ficar Parado → F1 … F6 |
+| `5` | PXG 5 Barbaracle | Ctrl+F4 → Ficar Parado → F1 … F6 |
+| `3` | PXG 3 Rhydon | Ctrl+F5 → Ficar Parado → F1 … F6 |
+| `6` | PXG 6 Excadrill | Ctrl+F6 → Ficar Parado → F1 … F6 |
 
-**Esperas, a editar na lista de ações depois de gravar:**
-- depois do F(slot): **500 ms**. O Pokémon leva ~0,5 s a sair, como se vê na live.
-- depois do Numpad7: **150 ms**.
-- entre golpes: **400 ms**. O mínimo deve rondar os 250 ms (o Mass Roon anda nos 250–500 ms). Começa com 400 ms e depois experimenta 300 e 250 ms. Se algum golpe deixar de sair, volta ao valor anterior.
+Os botões `/` (Ficar Parado), `0` (transporte), `8` e `9` são teclas normais, não macros.
 
-**Configuração:**
-- **Run Mode: "Once".** Nunca uses os modos Loop: a PXG proíbe macros que repetem sozinhas.
-- **Golpes com os números da fila de cima do teclado**, não com os do numpad. São teclas diferentes para o jogo.
-- **NumLock ligado ao gravar.** Com ele desligado, o Numpad7 é gravado como "Home".
-- Cada macro de burst tem cerca de 18 ações e a "Lura" cerca de 8, abaixo do limite de 30.
-- Se o teu ElfKey tiver menos de 6 teclas, diz-me e junto a "Lura" com outra tecla.
+**Esperas dentro das macros:**
+- 1 s entre golpes;
+- 0,5 s depois de chamar um Pokémon;
+- 1 s entre o Ficar Parado e o 1.º golpe de um Pokémon acabado de chamar. Com 0,15 s, o golpe 1 (Hone Claws, Dig) perdia-se;
+- no Aero, que já está cá fora, só 0,15 s.
 
-**Teclas normais (não são macros):**
-- **1:** Ancient Armor do Aero, 3 a 6 s antes de puxar.
-- **5:** Stone Edge do Aero, só na lure A com Elixir, logo a seguir à macro "Lura".
-- **F1:** traz o Aero de volta depois dos bursts. Com o Aero cá fora, recolhe-o.
+**Teclas à mão (não são macros):**
+- **F1:** Ancient Armor do Aero, 3 a 6 s antes de puxar.
+- **Espaço:** traz o Aero de volta depois dos bursts.
 - **Ultimate Nightmare Potion** no Aero sempre que ele volta. O Mass Roon faz isto em todas as lures.
-- **Elixir de Ataque** e **Revive**: alternados na lure A (ver abaixo).
-- **R com o rato em cima do Aero:** usa o Revive. Só funciona com o Aero na bola e nenhum Pokémon cá fora. Fica fora das macros, porque o ElfKey só move o rato a partir de onde ele está e não o consegue pôr num ponto fixo do ecrã. Truque: deixa o rato parado em cima do retrato do Aero na barra dos Pokémon (slot 1) durante a lure A. Assim o Revive passa a ser só carregar R.
+- **Rato em cima do retrato do Aero** antes do botão `7`, para o R do Revive acertar nele.
 
 Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de macros da PXG permite.
 
@@ -157,27 +140,22 @@ Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de
 ## 5. A rotação: ciclo de 3 lures
 
 ```
-LURE A, ciclo com Elixir:
-  1 → puxa → Elixir de Ataque → [Lura] + 5 (Stone Edge) → [Burst 2] Pupitar → F1 + Potion
-
-LURE A, ciclo com Revive:
-  1 → puxa → [Lura] → F1 (recolhe) → R (rato no Aero) → F1 (solta) → [Lura] → [Burst 2] Pupitar → F1 + Potion
-
-LURE B   1 → puxa → [Lura] → [Burst 3] Krookodile → [Burst 4] Barbaracle → F1 + Potion
-LURE C   1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill  → F1 + Potion
+LURE A com Elixir:   F1 → puxa → [1] Aero + Elixir + Stone Edge → [4] Pupitar → Espaço + Potion
+LURE A com Revive:   F1 → puxa → [.] Aero → [7] Revive + Aero → [4] Pupitar → Espaço + Potion
+LURE B               F1 → puxa → [.] Aero → [2] Krookodile → [5] Barbaracle → Espaço + Potion
+LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM  → [6] Excadrill  → Espaço + Potion
 …e volta à A, trocando Elixir ↔ Revive.
 ```
 
 - **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
-  - **Elixir:** antes da macro "Lura", para os +35% durante 20 s apanharem o Aero e o Pupitar. Nesta lure o Aero usa o Stone Edge (tecla 5).
-  - **Revive:** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
+  - **Elixir (botão 1):** o Elixir sai antes dos golpes, para os +35% durante 20 s apanharem o Aero e o Pupitar. **Nesta lure o Aero usa a skill de 50 s (Stone Edge)**, e a macro já a inclui.
+  - **Revive (botão 7):** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
     - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona com nenhum Pokémon cá fora.
-    - Passos: depois da macro "Lura", F1 recolhe o Aero. Com o rato em cima do retrato dele na barra, carregas R. F1 volta a soltá-lo e a "Lura" faz o segundo combo. No fim entra o Pupitar.
-    - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o segundo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.
+    - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o tempo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.
 - **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
 - **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
 - **Quando começar cada lure:** quando o **golpe 1 do Aero (Ancient Armor) estiver pronto**. É o Aero que marca o ritmo, como na live.
-- **Quando passar ao Pokémon seguinte:** assim que o último golpe do combo sair, cerca de 2,5–3 s depois de carregares na macro.
+- **Quando passar ao Pokémon seguinte:** assim que o último golpe do combo sair.
 - **Ritmo de referência:** ~48 s por lure, ou seja, ~2,5 min por ciclo. É o tempo que o Disk 4 precisa para os golpes de 50 s voltarem.
   - Se fores bastante mais rápido (menos de ~45 s por lure), alguns golpes de 50 s ainda não estão prontos quando o Pokémon volta. A macro carrega na mesma, o jogo diz "aguarde" e perdes só esse golpe.
 - **Recargas:**
@@ -186,7 +164,7 @@ LURE C   1 → puxa → [Lura] → [Burst 5] Rhydon TM  → [Burst 6] Excadrill 
   - Com Elixir e Revive alternados, cada um repete a cada 2 ciclos (~4,8 min a 48 s por lure). O Elixir chega sempre a tempo. O Revive pode faltar uns segundos: nesse caso espera um pouco antes de puxar a lure A, ou usa o Elixir no lugar dele.
 
 ### Se a lure não fechar
-1. Sobram 1 ou 2 bichos: acaba-os com os golpes de alvo único (teclas 7 em diante) do último Pokémon, como o Mass Roon faz com o Barbaracle.
+1. Sobram 1 ou 2 bichos: acaba-os com os golpes de alvo único (F7 em diante) do último Pokémon, como o Mass Roon faz com o Barbaracle.
 2. **A lure A não fecha, mesmo com Elixir ou Revive:** passa o **Barbaracle para a A** (Pupitar → Barbaracle), e a B fica com o Krookodile sozinho. O Pupitar acaba com slow e blind antes de o Barbaracle sair.
 3. **A B ou a C sobram muito** (os bichos morrem antes do segundo Pokémon): é dano desperdiçado. Diz-me e passo esse Pokémon para a lure que precisa, mantendo sempre um Pokémon com CC antes do Barbaracle e do Excadrill.
 
@@ -209,8 +187,8 @@ Análise completa da live: `docs/pxg/analise-massroon-braviary.md`.
 
 ## 7. Por confirmar no jogo
 
-- O intervalo mínimo entre golpes: começar em 400 ms e descer até ~250 ms.
+- Se os golpes 1 (Hone Claws, Dig) já saem com a espera de 1 s.
+- Se o intervalo entre golpes pode descer de 1 s (experimentar 0,5 s e depois 0,4 s).
+- Se o Stone Edge do Aero é frontal. Se for, os bichos têm de estar à frente do Aero quando carregas no botão 1.
 - A recarga real do Revive (a wiki diz 5 min).
-- Se alguma das F1–F6 entra em conflito com outra ação do jogo.
-- Que outros golpes são frontais (o Hyper Beam já está confirmado).
 - Se as duplas fecham as lures ao teu nível (ver secção 5).
