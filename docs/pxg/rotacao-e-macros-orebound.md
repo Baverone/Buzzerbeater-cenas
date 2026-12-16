@@ -1,6 +1,7 @@
 # Rotação e macros — team Orebound (Nightmare, Disk 4)
 
-Versão 3, de 2026-12-16: teclas do jogo e macros do rato (Razer Naga + Synapse) como estão agora.
+Versão 4, de 2026-12-16: só 2 macros no rato (combo com e sem a skill de 50 s), iguais para todos os Pokémon.
+Chamas tu cada Pokémon e carregas logo a seguir no botão do combo.
 A rotação vem de 6 minutos de uma live do Mass Roon na hunt Braviary (444 bichos/hora), aplicada ao
 team abaixo. O dano não foi testado: as duplas de cada lure afinam-se em jogo (ver "Se a lure não fechar").
 
@@ -63,7 +64,7 @@ A macro de burst carrega sempre F1 a F6. Quando sobra um lugar nos golpes 1–6,
 
 | Pokémon | 1 | 2 | 3 | 4 | 5 | 6 | 7 em diante |
 |---|---|---|---|---|---|---|---|
-| Mega Aerodactyl ✅ | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(só na lure A com Elixir: botão 1)* | Bite | Rock Throw, Rock Slide |
+| Mega Aerodactyl ✅ | Ancient Armor *(buff, à mão)* | Falling Rocks | Ancient Power *(slow)* | Giga Impact *(stun)* | Stone Edge (50) *(só na lure A com Elixir: combo com 50)* | Bite | Rock Throw, Rock Slide |
 | Shiny Pupitar ✅ | Ancient Power | Sand Tomb | Hyper Beam | Magnitude (50) | Earthquake *(slow)* | Sandstorm *(blind + slow)* | Rock Tomb, Dark Pulse, Rock Slide, Stone Edge |
 | Shiny Krookodile ✅ | Dig | Stomping Tantrum | Earthquake (50) | Shadow Rush (50) | Bite | Sand Tomb *(stun)* | Crunch, Sand Attack, Scratch |
 | Mega Barbaracle ✅ | Hone Claws *(buff)* | Falling Rocks | Rock Blast | Stone Edge (50) | Rock Throw | Power-Up Punch *(slow, alvo)* | Bubble Beam |
@@ -73,7 +74,7 @@ A macro de burst carrega sempre F1 a F6. Quando sobra um lugar nos golpes 1–6,
 ✅ = já arrumado no jogo (confirmado no print do Pupitar e no teu ficheiro de configurações).
 
 Notas:
-- **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O **Stone Edge (golpe 5) só sai na lure A com Elixir**: a macro do botão 1 carrega-o a seguir ao Giga Impact. Nas outras lures e na do Revive, o Aero fica só com os golpes de 40 s.
+- **O Aero** começa com Falling Rocks, como o Mass Roon, e acaba no Giga Impact (stun). O **Stone Edge (golpe 5) só sai na lure A com Elixir**: o combo com 50 (botão `7`) carrega-o a seguir ao Giga Impact. Nas outras lures e na do Revive, o Aero usa o combo sem 50 (botão `.`): golpes 1 a 4.
 - **O Barbaracle e o Excadrill** não têm stun. Acabam com o que têm de mais parecido (Power-Up Punch com slow, Sandstorm com blind), mas saem sempre depois de um Pokémon com stun.
 - **Shadow Rush** (golpe Nightmare do Krookodile) só funciona dentro da Nightmare.
 - **Pupitar confirmado no jogo:** tem os 10 golpes da tabela. O Hyper Beam e o Ancient Power são os dois "M6" da wiki.
@@ -102,60 +103,60 @@ Notas:
 | Revive | R, com o rato em cima do retrato do Aero |
 | Transporte | Numpad 0 |
 
-As macros usam o Ctrl+F2 … Ctrl+F8 por dentro. Não precisas de as decorar.
+As macros só usam o Ctrl+F8 (Ficar Parado) e os golpes F1 a F6.
 
-### Macros do rato (Synapse)
+### Botões do rato (Synapse)
 
-Cada botão corre uma macro **uma vez** ("tocar uma vez").
+Só há **2 macros**, iguais para todos os Pokémon. Não chamam o Pokémon: chamas tu e carregas logo a seguir num dos botões de combo.
 
-| Botão | Macro | O que faz |
+| Botão | O que faz | No Synapse |
 |---|---|---|
-| `1` | PXG 1 Aero 50s | Ficar Parado → F2 Falling Rocks → F3 Ancient Power → F4 Giga Impact → **F5 Stone Edge (50 s)** |
-| `.` | PXG ponto Aero | Ficar Parado → F2 → F3 → F4 |
-| `7` | PXG 7 Aero Revive | Espaço (recolhe) → R (Revive) → Espaço (solta) → Ficar Parado → F2 → F3 → F4 |
-| `4` | PXG 4 Pupitar Elixir | Ctrl+F2 → Ficar Parado → **Elixir de Ataque** → F1 … F6 |
-| `2` | PXG 2 Krookodile | Ctrl+F3 → Ficar Parado → F1 … F6 |
-| `5` | PXG 5 Barbaracle | Ctrl+F4 → Ficar Parado → F1 … F6 |
-| `3` | PXG 3 Rhydon | Ctrl+F5 → Ficar Parado → F1 … F6 |
-| `6` | PXG 6 Excadrill | Ctrl+F6 → Ficar Parado → F1 … F6 |
+| `7` | **Combo com 50:** Ficar Parado → golpes 1 a 6 | macro "PXG Combo com 50" |
+| `.` | **Combo sem 50:** Ficar Parado → golpes 1 a 4 | macro "PXG Combo sem 50" |
+| `1` | Chamar o Aero (Espaço) | função de teclado |
+| `4` | Chamar o Pupitar (Ctrl+F2) | função de teclado |
+| `2` | Chamar o Krookodile (Ctrl+F3) | função de teclado |
+| `5` | Chamar o Barbaracle (Ctrl+F4) | função de teclado |
+| `3` | Chamar o Rhydon (Ctrl+F5) | função de teclado |
+| `6` | Chamar o Excadrill (Ctrl+F6) | função de teclado |
+| `/`, `0`, `8`, `9` | Ficar Parado, transporte, Elixir de Vida, Elixir de Def | como estavam |
 
-Os botões `/` (Ficar Parado), `0` (transporte), `8` e `9` são teclas normais, não macros.
+Os botões 1 a 6 chamam o mesmo Pokémon de antes, só que já não fazem o combo.
 
-O **Elixir de Ataque está na macro do Pupitar** (botão `4`), não na do Aero. O Pupitar bebe-o logo a seguir a sair, por isso os +35% durante 20 s apanham o combo todo dele. Se o Elixir ainda estiver a recarregar, o jogo ignora o Ctrl+F7 e o Pupitar faz o combo normal. No Ultra Lab, o mesmo botão `4` serve para soltar o Pupitar já com o Elixir.
+**Qual dos dois combos:**
+- **Com 50 (`7`):** em todos os Pokémon que acabaste de chamar, e no Aero na lure do Elixir.
+- **Sem 50 (`.`):** só no Aero (quem lura), nas outras lures e nos dois combos da lure do Revive.
 
-**Esperas dentro das macros:**
-- 1 s entre golpes;
-- 0,5 s depois de chamar um Pokémon;
-- 1 s entre o Ficar Parado e o 1.º golpe de um Pokémon acabado de chamar. Com 0,15 s, o golpe 1 (Hone Claws, Dig) perdia-se;
-- no Aero, que já está cá fora, só 0,15 s.
+**Porque funciona com a tua barra como está:** no Aero, os golpes 1 a 4 não têm nenhuma skill de 50 s e o stun está no 4; o Stone Edge (50 s) está no 5. Nos outros, o CC está no 6. Num Pokémon novo que vá lurar, arruma-o igual: CC no 4 e a skill de 50 s no 5.
 
-**Teclas à mão (não são macros):**
-- **F1:** Ancient Armor do Aero, 3 a 6 s antes de puxar.
-- **Espaço:** traz o Aero de volta depois dos bursts.
-- **Ultimate Nightmare Potion** no Aero sempre que ele volta. O Mass Roon faz isto em todas as lures.
-- **Rato em cima do retrato do Aero** antes do botão `7`, para o R do Revive acertar nele.
+**Esperas dentro das macros:** 0,8 s entre o Ficar Parado e o golpe 1 (para um Pokémon acabado de sair não perder o golpe 1) e 1 s entre golpes.
 
-Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de macros da PXG permite.
+**À mão:**
+- **Chamar e carregar logo no combo.** Se demorares, o Pokémon pode andar antes do Ficar Parado e estragar os golpes frontais.
+- **Esperar que o combo acabe antes de chamar o seguinte.** Se chamares a meio, os golpes que faltam saem no Pokémon novo.
+- **F1** (Ancient Armor do Aero) 3 a 6 s antes de puxar. O combo também carrega no F1: se já o usaste, o jogo ignora e o Aero começa ~1 s mais tarde.
+- **Elixir de Ataque, Potions e Revive** (Espaço → R com o rato em cima do retrato do Aero → Espaço).
+
+Cada botão solta o combo de um só Pokémon, e carregas tu em cada um. É o que a FAQ de macros da PXG permite.
 
 ---
 
 ## 5. A rotação: ciclo de 3 lures
 
 ```
-LURE A com Elixir:   F1 → puxa → [1] Aero + Stone Edge → [4] Pupitar + Elixir → Espaço + Potion
-LURE A com Revive:   F1 → puxa → [.] Aero → [7] Revive + Aero → [4] Pupitar (Elixir a recarregar) → Espaço + Potion
-LURE B               F1 → puxa → [.] Aero → [2] Krookodile → [5] Barbaracle → Espaço + Potion
-LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM  → [6] Excadrill  → Espaço + Potion
+LURE A com Elixir:   F1 → puxa → [7] Aero → [4] Pupitar [7] + Elixir → [1] Aero + Potion
+LURE A com Revive:   F1 → puxa → [.] Aero → Espaço · R · Espaço → [.] Aero → [4] Pupitar [7] → [1] Aero + Potion
+LURE B               F1 → puxa → [.] Aero → [2] Krookodile [7] → [5] Barbaracle [7] → [1] Aero + Potion
+LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM [7]  → [6] Excadrill [7]  → [1] Aero + Potion
 …e volta à A, trocando Elixir ↔ Revive.
 ```
 
 - **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
-  - **Elixir:** o botão 1 faz o combo do Aero **com a skill de 50 s (Stone Edge)**. A seguir, o botão 4 chama o Pupitar e bebe o Elixir com ele cá fora, e os +35% durante 20 s apanham o combo todo do Pupitar. É o que se vê nos vídeos: o Elixir vai no Pokémon que sai depois de quem lura.
-  - **Revive (botão 7):** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
-    - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona com nenhum Pokémon cá fora.
-    - O botão 4 tenta beber o Elixir outra vez, mas a esta altura ainda está a recarregar, por isso não gasta nenhum.
+  - **Elixir:** o Aero faz o combo **com 50** (`7`), com o Stone Edge. A seguir chamas o Pupitar (`4`), carregas no `7` e bebes o Elixir logo a seguir, durante a espera antes do golpe 1. Os +35% durante 20 s apanham o combo todo do Pupitar. É o que se vê nos vídeos: o Elixir vai no Pokémon que sai depois de quem lura.
+  - **Revive:** dá ao Aero um segundo combo de 40 s, os dois **sem 50** (`.`).
+    - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona sem nenhum Pokémon cá fora.
     - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o tempo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.
-- **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
+- **Lures B e C = Aero + 2:** o Aero faz o combo sem 50. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
 - **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
 - **Quando começar cada lure:** quando o **golpe 1 do Aero (Ancient Armor) estiver pronto**. É o Aero que marca o ritmo, como na live.
 - **Quando passar ao Pokémon seguinte:** assim que o último golpe do combo sair.
@@ -164,7 +165,7 @@ LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM  → [6] Excadri
 - **Recargas:**
   - Elixir de Ataque: 3,5 min.
   - Revive: 5 min, segundo a wiki.
-  - Com Elixir e Revive alternados, cada um repete a cada 2 ciclos (~4,8 min a 48 s por lure). O Elixir chega sempre a tempo. Na lure do Revive, ~2,4 min depois, o Elixir ainda está a recarregar, por isso o botão 4 não o gasta. Se fores mais lento que ~70 s por lure, o Elixir já está pronto nessa lure e o Pupitar bebe-o lá também. O Revive pode faltar uns segundos: nesse caso espera um pouco antes de puxar a lure A, ou faz a lure A com o botão 1 em vez do 7.
+  - Com Elixir e Revive alternados, cada um repete a cada 2 ciclos (~4,8 min a 48 s por lure). O Elixir chega sempre a tempo. O Revive pode faltar uns segundos: nesse caso espera um pouco antes de puxar a lure A, ou faz a lure do Elixir em vez da do Revive.
 
 ### Se a lure não fechar
 1. Sobram 1 ou 2 bichos: acaba-os com os golpes de alvo único (F7 em diante) do último Pokémon, como o Mass Roon faz com o Barbaracle.
@@ -190,8 +191,8 @@ Análise completa da live: `docs/pxg/analise-massroon-braviary.md`.
 
 ## 7. Por confirmar no jogo
 
-- Se os golpes 1 (Hone Claws, Dig) já saem com a espera de 1 s.
+- Se os golpes 1 (Hone Claws, Dig) saem com a espera de 0,8 s depois do Ficar Parado (mais o tempo que demoras a carregar no botão do combo).
 - Se o intervalo entre golpes pode descer de 1 s (experimentar 0,5 s e depois 0,4 s).
-- Se o Stone Edge do Aero é frontal. Se for, os bichos têm de estar à frente do Aero quando carregas no botão 1.
+- Se o Stone Edge do Aero é frontal. Se for, os bichos têm de estar à frente do Aero quando carregas no combo com 50.
 - A recarga real do Revive (a wiki diz 5 min).
 - Se as duplas fecham as lures ao teu nível (ver secção 5).
