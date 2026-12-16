@@ -41,7 +41,7 @@ Multiplicadores da PXG na Nightmare: 2× (super efetivo), 1,75× (efetivo), 1×,
 Pyroar Male, Pyroar Female, Litleo, Houndoom, Mixed Fire, Simisear, Torkoal, Magby e Pansear, Turtonator.
 
 - Os 6 Pokémon batem a 1,6–2×. Rotação tal e qual.
-- **Atenção:** o **Excadrill leva 1,75×** dos golpes Fire (é Steel). Já entra depois do stun do Rhydon. Não o deixes fora mais do que o combo.
+- O Excadrill é fraco a Fire (é Steel), mas sai depois do stun do Rhydon e não apanha dano.
 
 ### Grupo 2 — Electric, Poison e Rock: o Ground bate forte, o Rock bate normal (**serve**)
 
@@ -51,8 +51,9 @@ Luxray, Raichu e Manectric, Eelektross, Elekid, Tynamo e Eelektrik, Grimer, Muk 
 - A lure **C** (Rhydon + Excadrill) é a mais forte. As lures **A** e **B** dependem mais do Elixir e do Revive.
 - Se uma lure não fechar, diz-me qual, para eu reequilibrar.
 - **Cuidado com duas hunts:**
-  - **Magnezone:** os golpes Steel acertam 2× no Aero, que é quem lura, e 1,75× no Pupitar e no Barbaracle. E o Aero só bate 0,75×.
-  - **Alolan Grimer:** usa golpes Ground, que acertam 2× no Aero e 1,75× no Pupitar, no Barbaracle e no Excadrill.
+  - **Magnezone:** os golpes Steel acertam 2× no Aero, que é quem lura. E o Aero só bate 0,75×.
+  - **Alolan Grimer:** usa golpes Ground, que acertam 2× no Aero.
+  - Nestas duas, o melhor é lurar com outro Pokémon (ver `melhores-teams-por-hunt.md`). Os outros saem depois de um stun e não apanham dano.
 
 ### Grupo 3 — Flying: **este team não serve**
 

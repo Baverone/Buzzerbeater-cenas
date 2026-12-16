@@ -27,8 +27,8 @@ Pyroar Male, Pyroar Female, Litleo, Houndoom, Mixed Fire, Simisear, Torkoal, Mag
 | 5 | Shiny Rhydon (TM) | TM | ✅ |
 | 6 | Mega Swampert | T1C | |
 
-- Saem o Excadrill, que leva 1,75× de Fire, e o Barbaracle.
-- Dano estimado: **+10 a 12%** sobre o teu team atual.
+- Saem o Excadrill e o Barbaracle: nestas hunts batem menos do que o Rampardos e o Swampert.
+- Dano estimado: **+10%** sobre o teu team atual.
 
 ### Electric e Poison — 7 hunts
 Luxray, Raichu e Manectric, Eelektross, Elekid, Tynamo e Eelektrik, Grimer, Muk e Seviper.
@@ -84,8 +84,7 @@ Braviary, Pidgeot, Honchkrow, Farfetch'd, Rufflet.
 | 6 | Mega Swampert | T1C | |
 
 - **Quem lura é o Excadrill**, porque o Aero leva 2×. A barra do Excadrill tem de ser arrumada como a de quem lura.
-- O Piloswine leva 1,75×, mas entra com o stun dele.
-- Dano estimado: **+30%**.
+- Dano estimado: **+28%**.
 
 ### Alolan Grimer
 | Lugar | Pokémon | Tier | |
@@ -93,13 +92,12 @@ Braviary, Pidgeot, Honchkrow, Farfetch'd, Rufflet.
 | 1 | Shiny Krookodile | T1H | ✅ |
 | 2 | Mega Swampert | T1C | |
 | 3 | Shiny Rhydon (TM) | TM | ✅ |
-| 4 | Mega Excadrill | T1H | ✅ |
+| 4 | Shiny Pupitar | T1B | ✅ |
 | 5 | Piloswine (TR) | TR | |
-| 6 | Shiny Torterra (TM) | TM | |
+| 6 | Mega Excadrill | T1H | ✅ |
 
 - **Quem lura é o Krookodile**, porque o Aero leva 2×.
-- O Excadrill leva 1,75×, mas entra depois do stun do Rhydon.
-- Dano estimado: **+24%**.
+- Dano estimado: **+19%**.
 
 ### O que comprar primeiro
 1. **Mega Swampert** — entra em 22 das 27 hunts.
@@ -144,7 +142,7 @@ Todas estas hunts são de Grass, e os bichos só batem Grass. Os Pokémon Poison
 - **Tier dentro da Nightmare:** T1B e T1H > TM > T1C > TR. A wiki diz que os T1H ficam acima dos T1C dentro da Nightmare.
 - **CC:** contam Stun, Silence, Confusion e Sleep. O Paralyze não conta, porque o Barbaracle tem Paralyze e no jogo não segura os bichos.
 - **Lugares:** os lugares 3 e 5 têm sempre CC, e a lure A tem CC de quem lura ou do lugar 2.
-- **Quem lura:** o Pokémon que lura não pode levar dano extra. Cada Pokémon que leva 1,75× ou mais perde 10% na conta.
+- **Dano que levam:** só conta para quem lura, que não pode levar dano extra. Os outros saem sempre depois de um stun e não apanham dano, por isso podem ser fracos ao elemento da hunt.
 
 Se testares o dano de algum destes Pokémon no jogo, os valores reais substituem a estimativa e os teams podem mudar.
 
