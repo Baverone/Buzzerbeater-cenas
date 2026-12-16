@@ -6,8 +6,8 @@ As macros do rato funcionam **por lugar na bolsa**, não por Pokémon. Se arruma
 
 | Lugar | Papel | Botão do rato | Lure |
 |---|---|---|---|
-| 1 | **Quem lura** (com device). Golpe 1 = buff de defesa (carregas tu no F1). Golpes 2–4 = área. Golpe 5 = a skill de 50 s | `.` (sozinho), `1` (com Elixir), `7` (com Revive) | todas |
-| 2 | Parceiro da lure A. **Tem de ter CC** | `4` | A |
+| 1 | **Quem lura** (com device). Golpe 1 = buff de defesa (carregas tu no F1). Golpes 2–4 = área. Golpe 5 = a skill de 50 s | `.` (sozinho), `1` (com a skill de 50 s), `7` (com Revive) | todas |
+| 2 | Parceiro da lure A. **Tem de ter CC**. O botão bebe o Elixir de Ataque com ele cá fora | `4` | A |
 | 3 | Abre a lure B. **Tem de ter CC** | `2` | B |
 | 4 | Fecha a lure B (pode não ter CC) | `5` | B |
 | 5 | Abre a lure C. **Tem de ter CC** | `3` | C |
@@ -18,14 +18,16 @@ Em cada Pokémon, os golpes 1 a 6 da barra são os de área, e **o CC fica em ú
 Ciclo de 3 lures, sempre igual:
 
 ```
-LURE A   [1] Elixir + skill de 50 s  ou  [.] → [7] Revive   →  [4]
+LURE A   [1] skill de 50 s  →  [4] + Elixir      ou      [.] → [7] Revive → [4]
 LURE B   [.]  →  [2]  →  [5]
 LURE C   [.]  →  [3]  →  [6]
 ```
 
 Antes de puxar, carregas no F1 (buff de quem lura). No fim de cada lure, trazes quem lura de volta com o Espaço.
 
-**Na lure do Elixir de Ataque, quem lura usa sempre a skill de 50 s** (golpe 5). O botão `1` já a carrega a seguir aos golpes 2–4. Nas outras lures e na do Revive não a usa.
+**Na lure do Elixir de Ataque, quem lura usa sempre a skill de 50 s** (golpe 5): é o botão `1`, que a carrega a seguir aos golpes 2–4. Nas outras lures e na do Revive não a usa.
+
+**O Elixir vai no Pokémon do lugar 2**: o botão `4` chama-o, dá Ficar Parado e bebe o Elixir antes do combo. Na lure do Revive o Elixir ainda está a recarregar (3,5 min), por isso o botão `4` não o gasta. No Ultra Lab, o mesmo botão solta o Pokémon do lugar 2 já com o Elixir.
 
 ## 2. Orebound — o teu team atual
 

@@ -110,16 +110,18 @@ Cada botão corre uma macro **uma vez** ("tocar uma vez").
 
 | Botão | Macro | O que faz |
 |---|---|---|
-| `1` | PXG 1 Aero Elixir | Elixir de Ataque → Ficar Parado → F2 Falling Rocks → F3 Ancient Power → F4 Giga Impact → **F5 Stone Edge (50 s)** |
+| `1` | PXG 1 Aero 50s | Ficar Parado → F2 Falling Rocks → F3 Ancient Power → F4 Giga Impact → **F5 Stone Edge (50 s)** |
 | `.` | PXG ponto Aero | Ficar Parado → F2 → F3 → F4 |
 | `7` | PXG 7 Aero Revive | Espaço (recolhe) → R (Revive) → Espaço (solta) → Ficar Parado → F2 → F3 → F4 |
-| `4` | PXG 4 Pupitar | Ctrl+F2 → Ficar Parado → F1 … F6 |
+| `4` | PXG 4 Pupitar Elixir | Ctrl+F2 → Ficar Parado → **Elixir de Ataque** → F1 … F6 |
 | `2` | PXG 2 Krookodile | Ctrl+F3 → Ficar Parado → F1 … F6 |
 | `5` | PXG 5 Barbaracle | Ctrl+F4 → Ficar Parado → F1 … F6 |
 | `3` | PXG 3 Rhydon | Ctrl+F5 → Ficar Parado → F1 … F6 |
 | `6` | PXG 6 Excadrill | Ctrl+F6 → Ficar Parado → F1 … F6 |
 
 Os botões `/` (Ficar Parado), `0` (transporte), `8` e `9` são teclas normais, não macros.
+
+O **Elixir de Ataque está na macro do Pupitar** (botão `4`), não na do Aero. O Pupitar bebe-o logo a seguir a sair, por isso os +35% durante 20 s apanham o combo todo dele. Se o Elixir ainda estiver a recarregar, o jogo ignora o Ctrl+F7 e o Pupitar faz o combo normal. No Ultra Lab, o mesmo botão `4` serve para soltar o Pupitar já com o Elixir.
 
 **Esperas dentro das macros:**
 - 1 s entre golpes;
@@ -140,17 +142,18 @@ Uma macro = um Pokémon, e carregas tu em cada uma. É exatamente o que a FAQ de
 ## 5. A rotação: ciclo de 3 lures
 
 ```
-LURE A com Elixir:   F1 → puxa → [1] Aero + Elixir + Stone Edge → [4] Pupitar → Espaço + Potion
-LURE A com Revive:   F1 → puxa → [.] Aero → [7] Revive + Aero → [4] Pupitar → Espaço + Potion
+LURE A com Elixir:   F1 → puxa → [1] Aero + Stone Edge → [4] Pupitar + Elixir → Espaço + Potion
+LURE A com Revive:   F1 → puxa → [.] Aero → [7] Revive + Aero → [4] Pupitar (Elixir a recarregar) → Espaço + Potion
 LURE B               F1 → puxa → [.] Aero → [2] Krookodile → [5] Barbaracle → Espaço + Potion
 LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM  → [6] Excadrill  → Espaço + Potion
 …e volta à A, trocando Elixir ↔ Revive.
 ```
 
 - **Lure A = Aero + 1:** o Aero, que tem o device, é quem faz mais dano aqui. A lure alterna entre Elixir e Revive:
-  - **Elixir (botão 1):** o Elixir sai antes dos golpes, para os +35% durante 20 s apanharem o Aero e o Pupitar. **Nesta lure o Aero usa a skill de 50 s (Stone Edge)**, e a macro já a inclui.
+  - **Elixir:** o botão 1 faz o combo do Aero **com a skill de 50 s (Stone Edge)**. A seguir, o botão 4 chama o Pupitar e bebe o Elixir com ele cá fora, e os +35% durante 20 s apanham o combo todo do Pupitar. É o que se vê nos vídeos: o Elixir vai no Pokémon que sai depois de quem lura.
   - **Revive (botão 7):** dá ao Aero um segundo combo de 40 s. Nesta lure o Aero **não** usa o Stone Edge.
     - Ordem: **Aero → Revive → Aero → Pupitar**. O Revive só funciona com nenhum Pokémon cá fora.
+    - O botão 4 tenta beber o Elixir outra vez, mas a esta altura ainda está a recarregar, por isso não gasta nenhum.
     - Os bichos ficam sempre presos: o 1.º combo do Aero acaba em stun e cobre o tempo que o Revive demora. O 2.º acaba em stun, e o Pupitar acaba em slow + blind.
 - **Lures B e C = Aero + 2:** o Aero não usa o Stone Edge. Fica só com os golpes de 40 s, e é isso que deixa as lures rápidas: o ritmo passa a ser o dos 40 s.
 - **O Stone Edge do Aero** só entra na lure A com Elixir, uma vez a cada 2 ciclos, por isso está sempre pronto.
@@ -161,7 +164,7 @@ LURE C               F1 → puxa → [.] Aero → [3] Rhydon TM  → [6] Excadri
 - **Recargas:**
   - Elixir de Ataque: 3,5 min.
   - Revive: 5 min, segundo a wiki.
-  - Com Elixir e Revive alternados, cada um repete a cada 2 ciclos (~4,8 min a 48 s por lure). O Elixir chega sempre a tempo. O Revive pode faltar uns segundos: nesse caso espera um pouco antes de puxar a lure A, ou usa o Elixir no lugar dele.
+  - Com Elixir e Revive alternados, cada um repete a cada 2 ciclos (~4,8 min a 48 s por lure). O Elixir chega sempre a tempo. Na lure do Revive, ~2,4 min depois, o Elixir ainda está a recarregar, por isso o botão 4 não o gasta. Se fores mais lento que ~70 s por lure, o Elixir já está pronto nessa lure e o Pupitar bebe-o lá também. O Revive pode faltar uns segundos: nesse caso espera um pouco antes de puxar a lure A, ou faz a lure A com o botão 1 em vez do 7.
 
 ### Se a lure não fechar
 1. Sobram 1 ou 2 bichos: acaba-os com os golpes de alvo único (F7 em diante) do último Pokémon, como o Mass Roon faz com o Barbaracle.
