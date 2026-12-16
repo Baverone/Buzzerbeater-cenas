@@ -12,7 +12,7 @@ team abaixo. O dano não foi testado: as duplas de cada lure afinam-se em jogo (
 >   Fire, Magby e Pansear, Litleo, Lycanroc, Rockruff, Cranidos, Rampardos e
 >   Sudowoodo, Grimer, Alolan Grimer, Muk e Seviper.
 > - **Não serve:** Braviary, Honchkrow, Pidgeot, Rufflet e Farfetch'd. Lá
->   precisas de um team de golpes Rock (ver `melhores-teams-por-hunt.md`).
+>   precisas de um team de golpes Rock, como o do Mass Roon na secção 6.
 
 ---
 

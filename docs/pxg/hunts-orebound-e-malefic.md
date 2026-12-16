@@ -53,7 +53,7 @@ Luxray, Raichu e Manectric, Eelektross, Elekid, Tynamo e Eelektrik, Grimer, Muk 
 - **Cuidado com duas hunts:**
   - **Magnezone:** os golpes Steel acertam 2× no Aero, que é quem lura. E o Aero só bate 0,75×.
   - **Alolan Grimer:** usa golpes Ground, que acertam 2× no Aero.
-  - Nestas duas, o melhor é lurar com outro Pokémon (ver `melhores-teams-por-hunt.md`). Os outros saem depois de um stun e não apanham dano.
+  - Os outros saem depois de um stun e não apanham dano.
 
 ### Grupo 3 — Flying: **este team não serve**
 
